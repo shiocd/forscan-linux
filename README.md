@@ -64,6 +64,7 @@ Everything else in the container is not saved between runs!
  * run this if you ever need to make configuration changes that persist between runs
 
 **`make clean build init`**
+ * Make Backups of your modules BEFORE you make any changes.
  * if you mess something up and want to start fresh
 
 
@@ -81,6 +82,6 @@ Final docker image size is around 1.5 GB.
 * No warranty, no support, no nothing.
 * It works for me, it might work for you.
 * Feel free to fork and send pull requests for any improvement.
+* Make Backups of your modules BEFORE you make any changes.
 
 **IF ANYTHING BREAKS, YOU GET TO KEEP BOTH PIECES.**
-
